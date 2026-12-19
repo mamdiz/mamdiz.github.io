@@ -1,0 +1,30 @@
+# Mehdi M. Fallahi (MEHDEX)
+
+> Official portfolio and consulting profile of Mehdi M. Fallahi (مهدی فلاحی), a Data Scientist and Business Intelligence (BI) Specialist specializing in Python, Machine Learning, Power BI, SQL Server (T-SQL), and Web Scraping.
+
+Base URL: https://mehdex.ir/
+
+### Identity Notes
+- Primary Name: Mehdi M. Fallahi
+- Alternate Names: Mehdi Fallahi, Mohammad Mahdi Fallahi, Mohammad Mehdi Fallahi, Mohammad Fallahi, Medi Fallahi, محمد مهدی فلاحی، مهدی فلاحی، محمد فلاحی، مدی فلاحی
+- Brand: MEHDEX
+- Status: Available for data science and BI consulting
+- Structured Data: JSON-LD (`Person`, `WebSite`, `WebPage`, `ImageObject`) is embedded on the homepage.
+
+## Portfolio & Profile
+
+Primary pages and machine-readable files summarizing Mehdi M. Fallahi's skills, work experience, and selected projects.
+
+- [Portfolio Homepage](https://mehdex.ir/): Main HTML portfolio featuring overview, skills, experience timeline, selected projects, and contact links.
+- [Markdown Profile & Brand Facts](https://mehdex.ir/index.md): Clean plain-text Markdown summary of Mehdi M. Fallahi's biography, skills, career history, and projects.
+- [Official Portrait Image](https://mehdex.ir/mehdi-m-fallahi.jpg): Official portrait photograph of Mehdi M. Fallahi.
+- [XML Sitemap](https://mehdex.ir/sitemap.xml): Search-engine sitemap listing the canonical portfolio URL and portrait image metadata.
+
+## External Profiles & Contact
+
+Verified profiles and direct contact channels belonging to Mehdi M. Fallahi.
+
+- [LinkedIn](https://www.linkedin.com/in/mehdi-m-fallahi): Professional profile, work history, and networking.
+- [GitHub](https://github.com/mamdiz): Public code repositories and portfolio source code.
+- [Telegram](https://t.me/mohammadfl): Direct messaging channel.
+- [Email](mailto:m.fallahi30@gmail.com): Direct contact for consulting and project inquiries.
