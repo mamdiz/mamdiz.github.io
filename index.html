@@ -19,6 +19,10 @@
     <meta name="robots" content="index, follow, max-image-preview:large" />
     <link rel="canonical" href="https://mehdex.ir/" />
 
+    <!-- AI / LLM Discoverability (llms.txt v2.1) -->
+    <link rel="describedby" type="text/plain" href="https://mehdex.ir/llms.txt" />
+    <link rel="alternate" type="text/markdown" href="https://mehdex.ir/index.md" />
+
     <!-- Preload Hero Image -->
     <link rel="preload" as="image" href="mehdi-m-fallahi.jpg" fetchpriority="high" />
 
@@ -405,11 +409,11 @@
             color: #60a5fa;
         }
 
-        /* Hero Section */
+        /* Hero Section (min-height: auto on mobile avoids Googlebot tall-viewport gap) */
         .hero {
             position: relative;
             isolation: isolate;
-            min-height: 100vh;
+            min-height: auto;
             display: flex;
             align-items: center;
             justify-content: center;
@@ -1079,6 +1083,7 @@
             }
 
             .hero {
+                min-height: min(100vh, 920px);
                 padding: 5rem 0 4rem;
             }
 
@@ -1611,7 +1616,7 @@
             }, { passive: true });
         }
 
-        // Particle Network Effect
+        // Particle Network Effect (sized to hero container so it never stretches)
         const canvas = document.getElementById('particles');
         const ctx = canvas ? canvas.getContext('2d') : null;
         if (canvas && ctx) {
@@ -1622,8 +1627,9 @@
             let mouseY = -1000;
 
             function initParticles() {
-                width = window.innerWidth;
-                height = window.innerHeight;
+                const heroSection = canvas.parentElement;
+                width = (heroSection && heroSection.offsetWidth) || window.innerWidth;
+                height = (heroSection && heroSection.offsetHeight) || window.innerHeight;
                 canvas.width = width;
                 canvas.height = height;
                 particles = [];
